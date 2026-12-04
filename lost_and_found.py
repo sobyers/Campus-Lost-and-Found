@@ -8,6 +8,8 @@ items = []
 
 # Keeps track of the next item ID
 next_id = 1
+
+
 # Displays the main menu
 def main_menu():
 
@@ -23,6 +25,37 @@ def main_menu():
     print("==============================")
 
 
+# Reports a lost or found item
+def report_item(status):
+
+    global next_id
+
+    print("\nEnter the following item information:")
+
+    name = input("Item name: ")
+    description = input("Description: ")
+    category = input("Category: ")
+    location = input("Location lost or found: ")
+    date = input("Date lost or found: ")
+
+    item = {
+        "id": next_id,
+        "name": name,
+        "description": description,
+        "category": category,
+        "location": location,
+        "date": date,
+        "status": status
+    }
+
+    items.append(item)
+
+    print("\nItem successfully reported!")
+    print("Your item ID is:", next_id)
+
+    next_id = next_id + 1
+
+
 # Runs the program
 def main():
 
@@ -35,10 +68,10 @@ def main():
         choice = int(input("Enter your choice: "))
 
         if choice == 1:
-            print("Report a Lost Item")
+            report_item("Lost")
 
         elif choice == 2:
-            print("Report a Found Item")
+            report_item("Found")
 
         elif choice == 3:
             print("Search for an Item")
