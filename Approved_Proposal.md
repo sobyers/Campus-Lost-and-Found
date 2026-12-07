@@ -114,3 +114,5 @@ Our project milestones include:
 We will test our program using valid data, invalid inputs, and edge cases to confirm everything operates correctly.
 
 We plan to verify standard entries, bad input choices, and empty-state conditions to ensure all options produce the expected results.
+
+## 10. Corrections
