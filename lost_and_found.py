@@ -1,6 +1,8 @@
 # Campus Lost and Found Tracker
 # This program allows users to report, search, and manage lost and found items.
 
+import json
+
 # List to store all reported items
 items = []
 
@@ -8,52 +10,35 @@ items = []
 next_id = 1
 
 
-# Loads saved items from the file
+# Loads saved items from the JSON file
 def load_items():
 
     global items, next_id
 
     try:
-        file = open("items.txt", "r")
+        file = open("items.json", "r")
 
-        for line in file:
-            information = line.split(",")
+        data = file.read()
+        file.close()
 
-            item = {
-                "id": int(information[0]),
-                "name": information[1],
-                "description": information[2],
-                "category": information[3],
-                "location": information[4],
-                "date": information[5],
-                "status": information[6].strip()
-            }
+        items = json.loads(data)
 
-            items.append(item)
-
+        for item in items:
             if item["id"] >= next_id:
                 next_id = item["id"] + 1
-
-        file.close()
 
     except FileNotFoundError:
         items = []
 
 
-# Saves items to the file
+# Saves items to the JSON file
 def save_items():
 
-    file = open("items.txt", "w")
+    file = open("items.json", "w")
 
-    for item in items:
+    data = json.dumps(items, indent=4)
 
-        file.write(str(item["id"]) + ",")
-        file.write(item["name"] + ",")
-        file.write(item["description"] + ",")
-        file.write(item["category"] + ",")
-        file.write(item["location"] + ",")
-        file.write(item["date"] + ",")
-        file.write(item["status"] + "\n")
+    file.write(data)
 
     file.close()
 
