@@ -22,7 +22,7 @@ The program uses eight functions: four for the menu option, a main function, a f
 ## Exact Run Command
 ---
 ## File Descriptions
-lost_and_found.py: Holds all of the python code for the program.
+lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
 item.txt: File used to store all reported items
 test_log: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
 ## Known Limitations
