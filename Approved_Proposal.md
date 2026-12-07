@@ -1,0 +1,54 @@
+Group information:
+Group number: Team 7 
+project title: Campus Lost and Found Tracker
+all members’ names: Kallie Keiter, Sophia Byers
+GitHub usernames: kkeiter@ksu.edu, sobyers@ksu.edu
+Problem and Users
+Our project is a Lost and Found Tracker designed to help college students keep track of lost belongings. Students often lose things like water bottles, keys, wallets, headphones, and backpacks, and finding them can be difficult without an organized system. Our application will allow students to report lost or found items and search through existing reports. This will make it easier for students and campus staff to help return lost belongings.
+Application Workflow
+When the program starts, users will see a main menu with these options:
+Report a Lost Item
+Report a Found Item
+Search for an Item
+View All Reported Items
+Update an Item's Status
+Exit
+Users will enter information such as the item's name, description, category, and location. The program will save the information, display search results, and allow users to update item statuses. The menu will continue until the user chooses to exit. All reports will be saved to a file so they are available the next time the program is opened.
+Core Features
+Feature 1: Report Lost and Found Items
+Users can report lost or found items by entering information such as the name, description, category, and location. Each item will receive a unique ID.
+Feature 2: Search for Items
+Users can search for items by name, category, or location. The program will display any matching results.
+Feature 3: View and Update Reports
+Users can view all reported items and see whether they are lost, found, or returned. They can also update an item's status when it has been returned.
+Optional Extensions:
+Delete incorrect or outdated reports.
+Sort items by date or category.
+Display a summary of reported items.
+Originality Statement
+Our project is different from previous homework and labs because it focuses on solving a real-world problem. Instead of completing calculations, playing a game, or recommending movies, our application will help students report, search for, and manage lost belongings. Although we will use similar Python concepts, the purpose and features of our application are different.
+Course Concept Plan
+Conditionals: Check menu choices and validate information.
+Loops: Keep the menu running and search through reported items.
+Functions: Separate the different features into individual functions.
+Lists: Store multiple reported items.
+Dictionaries: Store each item's information, including its ID, name, description, category, location, date, and status.
+File Handling: Use a JSON file to save and load reports.
+Classes and Objects: We do not plan to use these because lists and dictionaries should be enough for our project.
+Data and Validation
+We will store each item's ID, name, description, category, location, date reported, and current status. The information will be stored in a list of dictionaries and saved in a JSON file.
+We will check for invalid menu choices, empty required fields, and incorrect item IDs. If the saved file does not exist when the program starts, it will create an empty list and allow the user to continue.
+Team Plan
+Member 1: Work on reporting lost and found items and the search feature.
+Member 2: Work on displaying reports, updating item statuses, the main menu, and file handling.
+We will work together to combine our code, test the different features, and fix any errors. We will use GitHub to share our work and keep track of our progress.
+GitHub Repository and Project Milestones
+We plan to create a shared GitHub repository where both members can work on the project and keep track of changes. We will use it to share code, review each other's work, and stay organized.
+Get our project proposal approved.
+Start building our assigned features.
+Combine our code into one working program.
+Test the application and fix any problems.
+Finish the README and testing log.
+Record our final project presentation.
+Initial Testing Plan
+We will test our program using valid data, invalid inputs, and edge cases to confirm everything operates correctly. We plan to verify standard entries, bad input choices, and empty state conditions to ensure all options produce the expected results.
