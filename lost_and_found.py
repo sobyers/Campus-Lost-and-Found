@@ -1,8 +1,6 @@
 # Campus Lost and Found Tracker
 # This program allows users to report, search, and manage lost and found items.
 
-import json
-
 # List to store all reported items
 items = []
 
@@ -10,44 +8,54 @@ items = []
 next_id = 1
 
 
-# Loads saved items from the JSON file
+# Loads saved items from the file
 def load_items():
 
     global items, next_id
 
     try:
-        with open("items.json", "r") as file:
-            loaded_items = json.load(file)
+        file = open("items.txt", "r")
 
-        if type(loaded_items) == list:
-            items = loaded_items
+        for line in file:
+            information = line.split(",")
 
-            # Finds the next available ID
-            for item in items:
-                if item["id"] >= next_id:
-                    next_id = item["id"] + 1
+            item = {
+                "id": int(information[0]),
+                "name": information[1],
+                "description": information[2],
+                "category": information[3],
+                "location": information[4],
+                "date": information[5],
+                "status": information[6].strip()
+            }
 
-        else:
-            print("The saved data is not in the correct format.")
-            items = []
+            items.append(item)
+
+            if item["id"] >= next_id:
+                next_id = item["id"] + 1
+
+        file.close()
 
     except FileNotFoundError:
         items = []
 
-    except json.JSONDecodeError:
-        print("The saved data could not be read.")
-        items = []
 
-
-# Saves items to the JSON file
+# Saves items to the file
 def save_items():
 
-    try:
-        with open("items.json", "w") as file:
-            json.dump(items, file, indent=4)
+    file = open("items.txt", "w")
 
-    except OSError:
-        print("There was a problem saving the items.")
+    for item in items:
+
+        file.write(str(item["id"]) + ",")
+        file.write(item["name"] + ",")
+        file.write(item["description"] + ",")
+        file.write(item["category"] + ",")
+        file.write(item["location"] + ",")
+        file.write(item["date"] + ",")
+        file.write(item["status"] + "\n")
+
+    file.close()
 
 
 # Displays the main menu
@@ -65,7 +73,7 @@ def main_menu():
     print("==============================")
 
 
-# Displays information about one item
+# Displays information about an item
 def display_item(item):
 
     print("\n------------------------------")
@@ -85,35 +93,35 @@ def report_item(status):
 
     print("\nEnter the following item information:")
 
-    name = input("Item name: ").strip()
+    name = input("Item name: ")
 
     while name == "":
         print("Item name cannot be empty.")
-        name = input("Item name: ").strip()
+        name = input("Item name: ")
 
-    description = input("Description: ").strip()
+    description = input("Description: ")
 
     while description == "":
         print("Description cannot be empty.")
-        description = input("Description: ").strip()
+        description = input("Description: ")
 
-    category = input("Category: ").strip()
+    category = input("Category: ")
 
     while category == "":
         print("Category cannot be empty.")
-        category = input("Category: ").strip()
+        category = input("Category: ")
 
-    location = input("Location lost or found: ").strip()
+    location = input("Location lost or found: ")
 
     while location == "":
         print("Location cannot be empty.")
-        location = input("Location lost or found: ").strip()
+        location = input("Location lost or found: ")
 
-    date = input("Date lost or found: ").strip()
+    date = input("Date lost or found: ")
 
     while date == "":
         print("Date cannot be empty.")
-        date = input("Date lost or found: ").strip()
+        date = input("Date lost or found: ")
 
     item = {
         "id": next_id,
@@ -138,14 +146,14 @@ def report_item(status):
 # Searches for an item by name, category, or location
 def search_items():
 
-    search = input("\nEnter an item name, category, or location: ").strip()
+    search = input("\nEnter an item name, category, or location: ")
+
+    found = False
 
     if search == "":
         print("Please enter something to search for.")
 
     else:
-        found = False
-
         for item in items:
 
             if (search.lower() in item["name"].lower()
@@ -181,9 +189,7 @@ def update_item_status():
         print("\nThere are no items to update.")
 
     else:
-        print("\n========== UPDATE ITEM STATUS ==========")
-
-        item_id = input("Enter the ID of the item you want to update: ")
+        item_id = input("\nEnter the ID of the item you want to update: ")
 
         found = False
 
@@ -203,21 +209,19 @@ def update_item_status():
 
                 if new_status == "1":
                     item["status"] = "Lost"
-                    print("\nStatus updated to Lost.")
-                    save_items()
 
                 elif new_status == "2":
                     item["status"] = "Found"
-                    print("\nStatus updated to Found.")
-                    save_items()
 
                 elif new_status == "3":
                     item["status"] = "Returned"
-                    print("\nStatus updated to Returned.")
-                    save_items()
 
                 else:
                     print("\nInvalid status choice.")
+
+                if new_status == "1" or new_status == "2" or new_status == "3":
+                    save_items()
+                    print("\nStatus successfully updated.")
 
                 found = True
 
