@@ -248,8 +248,6 @@ def update_item_status():
 def summarize_categories():
     
     categories = {}
-
-    print("\n========================================")
     
     for item in items:
         
@@ -304,6 +302,7 @@ def main():
 
         elif choice == "4":
             view_all_items()
+            summarize_catagories()
 
         elif choice == "5":
             update_item_status()
