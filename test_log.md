@@ -20,6 +20,7 @@ This test log records the testing completed for the Campus Lost and Found Tracke
 | 11 | Empty Item List | Start with no reported items and select option 4. | A message says there are currently no reported items. | Pending testing | Pending |
 | 12 | Save and Load Data | Report an item, exit, reopen the program, and view all items. | Previously reported items are still available. | Pending testing | Pending |
 | 13 | Update Saved Data | Change an item's status, exit, reopen the program, and view the item. | The updated status is still saved. | Pending testing | Pending |
+| 14 | Delete Saved Data | Delete an item, exit, reopen the program, and see if item has been removed | The item has been removed from list and file. | Pending testing | Pending |
 
 ## Testing Summary
 
