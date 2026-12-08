@@ -119,8 +119,7 @@ def valid_date(date):
             if day > 28:
                 print("Day does not exist.")
                 return False
-
-    print(f"Date: {month} / {day} / {year}")        
+       
     return True
 
 
@@ -190,7 +189,7 @@ def report_item(status):
         print("Please format date as mm/dd/yyyy")
         date = input("Date lost or found: ")
         if valid_date(date):
-            stop_while = True
+            stop_loop = True
 
     item = {
         "id": next_id,
