@@ -72,6 +72,58 @@ def display_item(item):
     print("Status:", item["status"])
 
 
+# Check if date given follows format
+def valid_date(date):
+    
+    if len(date) != 10 or date[2] != "/" or date[5] != "/":
+        print("Incorrect Format.")
+        return False
+
+    segments = date.split("/")
+    month = segments[0]
+    day = segments[1]
+    year = segments[2]
+
+    if not(month.isdigit() and day.isdigit() and year.isdigit()):
+        print("Incorrect Format.")
+        return False
+
+    month = int(month)
+    day = int(day)
+    year = int(year)
+
+    if month < 1 or month > 12:
+        print("Month does not exist.")
+        return False
+    
+    if day < 1:
+        print("Day does not exist.")
+        return False
+    
+    else:
+        
+        if month == 3 or month == 5 or month == 7 or month == 8 or month == 12:
+        
+            if day > 31:
+                print("Day does not exist.")
+                return False
+        
+        elif month == 1 or month == 4 or month == 6 or month == 9 or month == 10 or month == 11:
+        
+            if day > 30:
+                print("Day does not exist.")
+                return False
+        
+        elif month == 2:
+        
+            if day > 28:
+                print("Day does not exist.")
+                return False
+
+    print(f"Date: {month} / {day} / {year}")        
+    return True
+
+
 # Reports a lost or found item
 def report_item(status):
 
@@ -94,7 +146,7 @@ def report_item(status):
     print("Please select a category:\n1. Cell Phones\n2. Keys\n3. Wallets\n4. Water Bottles\n5. Clothes\n6. Sports Equipment\n7. Miscellaneous")
     category = input("Category: ")
     
-    while not category.isdigit() or int(category) < 1 or int(category) > 7:
+    while not(category.isdigit()) or int(category) < 1 or int(category) > 7:
         if category == "":
             print("Category cannot be empty.")
         
@@ -132,11 +184,13 @@ def report_item(status):
         print("Location cannot be empty.")
         location = input("Location lost or found: ")
 
+    stop_loop = False
+    
+    while stop_loop == False:
+    print("Please format date as mm/dd/yyyy")
     date = input("Date lost or found: ")
-
-    while date == "":
-        print("Date cannot be empty.")
-        date = input("Date lost or found: ")
+    if valid_date(date):
+        stop_while = True
 
     item = {
         "id": next_id,
