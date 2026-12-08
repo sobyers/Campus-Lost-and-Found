@@ -214,6 +214,41 @@ def update_item_status():
             print("\nNo item was found with that ID.")
 
 
+# gives a number of how many items are in each category
+def summarize_categories():
+    
+    categories = {}
+
+    print("\n========================================")
+    
+    for item in items:
+        
+        if item["category"] not in categories:
+            categories[item["category"]] = 1
+        
+        else:
+            categories[item["category"]] += 1
+    
+    for key, value in categories.items():
+        print(f"\n{key}: {value}")
+        print("\n========================================")
+
+
+# deletes entries from the text file
+def delete_reported():  
+    
+    delete_ID = input("Enter the ID of the item you you want to delete.").strip()
+    
+    for item in items:
+        if str(item["id"]) == delete_ID:
+            items.remove(item)
+            save_items()
+            print("Item Deleted.")
+            return
+    
+    print("Item not found.")
+
+
 # Runs the program
 def main():
 
@@ -221,7 +256,7 @@ def main():
 
     choice = ""
 
-    while choice != "6":
+    while choice != "8":
 
         main_menu()
 
@@ -243,7 +278,11 @@ def main():
             update_item_status()
 
         elif choice == "6":
+            delete_reported()
+        
+        elif choice == "7":
             print("\nThank you for using Campus Lost and Found!")
+            choice = "8"
 
         else:
             print("\nInvalid choice. Please enter a number from 1 to 6.")
