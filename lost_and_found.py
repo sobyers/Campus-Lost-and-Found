@@ -123,7 +123,7 @@ def report_item(status):
     elif category == 6:
         category = "Sports Equipment"
     
-    elif category == 7
+    elif category == 7:
         category == "Miscellaneous"
 
     location = input("Location lost or found: ")
