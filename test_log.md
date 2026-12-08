@@ -22,6 +22,7 @@ This test log records the testing completed for the Campus Lost and Found Tracke
 | 13 | Update Saved Data | Change an item's status, exit, reopen the program, and view the item. | The updated status is still saved. | Pending testing | Pending |
 | 14 | Delete Saved Data | Delete an item, exit, reopen the program, and see if item has been removed. | The item has been removed from list and file. | Pending testing | Pending |
 | 15 | Date Formatting | Give a wrongly formatted or nonexistent date. | Date is reprompted until correct format and existent date is given. | Pending testing | Pending |
+| 16 | Outdated deletion | Enter a new input six months older. | Items older than six months will be deleted. | Pending testing | Pending |
 
 ## Testing Summary
 
