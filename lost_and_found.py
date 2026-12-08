@@ -331,6 +331,40 @@ def delete_reported():
     print("Item not found.")
 
 
+# Deletes items that are six months older than the newest item by month and year
+def delete_outdated():
+    
+    newest_year = 0
+    newest_month = 0
+    
+    for item in items:
+        split_date = item["date"].split("/")
+        month = int(split_date[0])
+        year = int(split_date[2])
+        
+        if year > newest_year:
+            newest_year = year
+            newest_month = month
+        elif year == newest_year and month > newest_month:
+            newest_month = month
+
+    newest_item = newest_year * 12 + newest_month
+    outdated_items = []
+
+    for item in items:
+        split_date = item["date"].split("/")
+        month = int(split_date[0])
+        year = int(split_date[2])
+
+        item_date = year * 12 + month
+
+        if newest_item - item_date > 6:
+            outdated_items.append(item)
+
+    for item in outdated_items:
+        items.remove(item)
+
+
 # Runs the program
 def main():
 
@@ -341,6 +375,7 @@ def main():
     while choice != "8":
 
         main_menu()
+        delete_outdated()
 
         choice = input("Enter your choice: ")
 
