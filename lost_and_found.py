@@ -91,11 +91,40 @@ def report_item(status):
         print("Description cannot be empty.")
         description = input("Description: ")
 
+    print("Please select a category:\n1. Cell Phones\n2. Keys\n3. Wallets\n4. Water Bottles\n5. Clothes\n6. Sports Equipment\n7. Miscellaneous")
     category = input("Category: ")
+    
+    while not category.isdigit() or int(category) < 1 or int(category) > 7:
+        if category == "":
+            print("Category cannot be empty.")
+        
+        else:
+            print("Category must be a number between 1 and 7.")
 
-    while category == "":
-        print("Category cannot be empty.")
         category = input("Category: ")
+
+    category = int(category)
+    
+    if category == 1:
+        category = "Cell Phones"
+    
+    elif category == 2:
+        category = "Keys"
+    
+    elif category == 3:
+        category = "Wallets"
+    
+    elif category == 4:
+        category = "Water Bottles"
+    
+    elif category == 5:
+        category = "Clothes"
+    
+    elif category == 6:
+        category = "Sports Equipment"
+    
+    elif category == 7
+        category == "Miscellaneous"
 
     location = input("Location lost or found: ")
 
