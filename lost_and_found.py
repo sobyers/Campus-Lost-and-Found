@@ -241,6 +241,7 @@ def delete_reported():
     delete_ID = input("Enter the ID of the item you you want to delete. ").strip()
     
     for item in items:
+        
         if str(item["id"]) == delete_ID:
             items.remove(item)
             save_items()
