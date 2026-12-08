@@ -187,10 +187,10 @@ def report_item(status):
     stop_loop = False
     
     while stop_loop == False:
-    print("Please format date as mm/dd/yyyy")
-    date = input("Date lost or found: ")
-    if valid_date(date):
-        stop_while = True
+        print("Please format date as mm/dd/yyyy")
+        date = input("Date lost or found: ")
+        if valid_date(date):
+            stop_while = True
 
     item = {
         "id": next_id,
@@ -356,7 +356,7 @@ def main():
 
         elif choice == "4":
             view_all_items()
-            summarize_catagories()
+            summarize_categories()
 
         elif choice == "5":
             update_item_status()
