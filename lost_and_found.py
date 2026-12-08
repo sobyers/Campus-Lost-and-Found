@@ -54,7 +54,8 @@ def main_menu():
     print("3. Search for an Item")
     print("4. View All Reported Items")
     print("5. Update an Item's Status")
-    print("6. Exit")
+    print("6. Delete a Reported Item")
+    print("7. Exit")
     print("==============================")
 
 
@@ -214,7 +215,7 @@ def update_item_status():
             print("\nNo item was found with that ID.")
 
 
-# gives a number of how many items are in each category
+# Gives a number for how many items are in each category
 def summarize_categories():
     
     categories = {}
@@ -234,10 +235,10 @@ def summarize_categories():
         print("\n========================================")
 
 
-# deletes entries from the text file
+# Deletes entries from the text file
 def delete_reported():  
     
-    delete_ID = input("Enter the ID of the item you you want to delete.").strip()
+    delete_ID = input("Enter the ID of the item you you want to delete. ").strip()
     
     for item in items:
         if str(item["id"]) == delete_ID:
