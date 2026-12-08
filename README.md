@@ -12,8 +12,9 @@ The purpose of this project is to create an application that allows users to rep
 - Specific lost items can be searched for in the file using name, location, or category. If the search matches any of these categories the user will receive a matching item or will be informed there are no items matching that description.
 - Users can see every item listed in the file with their ID, name, description, category, location, date added, and whether the item is lost, found, or returned.
 - Users can update an items status (lost, found, or returned).
+- Users can delete items from the file.
 
-The program uses eight functions: four for the menu option, a main function, a function that displays the listed information about each item, a function that loads entries from the text file, and a function that adds items to the text file.
+The program uses ten functions: five for the menu option, a function that summarizes all categories of data, a main function, a function that displays the listed information about each item, a function that loads entries from the text file, and a function that adds items to the text file.
 ## Usage Instructions
 - Select a number from the displayed menu, both valid and invalid will show a result.
 - Fill in all fields the program prompts.
@@ -22,8 +23,9 @@ The program uses eight functions: four for the menu option, a main function, a f
 ## Exact Run Command
 ---
 ## File Descriptions
-lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
-item.txt: File used to store all reported items
-test_log: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
+- lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
+- item.txt: File used to store all reported items
+- test_log: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
 ## Known Limitations
----
+- The current text-file format uses commas to separate item information. Commas inside item descriptions or other fields may cause loading problems.
+- All required item fields must be entered before an item can be reported.
