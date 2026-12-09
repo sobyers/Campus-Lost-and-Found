@@ -102,12 +102,12 @@ We plan to create a shared GitHub repository where both members can work on the 
 
 Our project milestones include:
 
-1. Get our project proposal approved.
-2. Start building our assigned features.
-3. Combine our code into one working program.
-4. Test the application and fix any problems.
-5. Finish the README and testing log.
-6. Record our final project presentation.
+1. Get our project proposal approved. 12/2
+2. Start building our assigned features. 12/2
+3. Combine our code into one working program. 12/6
+4. Test the application and fix any problems. 12/7
+5. Finish the README and testing log. 12/8
+6. Record our final project presentation. 12/9
 
 ## 9. Initial Testing Plan
 
@@ -116,3 +116,6 @@ We will test our program using valid data, invalid inputs, and edge cases to con
 We plan to verify standard entries, bad input choices, and empty-state conditions to ensure all options produce the expected results.
 
 ## 10. Corrections
+We added our user names.
+We added real test cases like searching for an item that doesn't exist, an empty item name, or an invalid ID. There's also a save, close, and restart test.
+We added dates to our milestones. 
