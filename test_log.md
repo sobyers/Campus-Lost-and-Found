@@ -7,15 +7,15 @@ This test log records the testing completed for the Campus Lost and Found Tracke
 
 | Test # | Feature | Input / Steps | Expected Result | Actual Result | Status |
 |---|---|---|---|---|---|
-| 1 | Report Lost Item | Select option 1 and enter a water bottle with all required information. | Item is saved with a Lost status and assigned an ID. | Pending testing | Pending |
-| 2 | Report Found Item | Select option 2 and enter a set of keys with all required information. | Item is saved with a Found status and assigned an ID. | Pending testing | Pending |
-| 3 | Search by Name | Search for "Water Bottle." | The matching water bottle appears. | Pending testing | Pending |
-| 4 | Search by Category | Search for "Electronics." | Items in the Electronics category appear. | Pending testing | Pending |
-| 5 | Search for Missing Item | Search for an item that has not been reported. | A message says no matching items were found. | Pending testing | Pending |
-| 6 | View All Items | Select option 4 after reporting multiple items. | All reported items are displayed. | Pending testing | Pending |
-| 7 | Update Item Status | Select option 5 and change an item's status to Returned. | The item's status changes to Returned. | Pending testing | Pending |
-| 8 | Invalid Item ID | Enter an ID that does not exist. | A message says no item was found with that ID. | Pending testing | Pending |
-| 9 | Invalid Menu Choice | Enter an invalid menu choice, such as 9. | An error message appears and the menu displays again. | Pending testing | Pending |
+| 1 | Report Lost Item | Select option 1 and enter a water bottle with all required information. | Item is saved with a Lost status and assigned an ID. | Successful and ID created | Done |
+| 2 | Report Found Item | Select option 2 and enter a set of keys with all required information. | Item is saved with a Found status and assigned an ID. | Successful and ID created | Done |
+| 3 | Search by Name | Search for "Water Bottle." | The matching water bottle appears. | Same Item, Successful | Done |
+| 4 | Search by Category | Search for "Electronics." | Items in the Electronics category appear. | Successful stated that the keys were there | Done |
+| 5 | Search for Missing Item | Search for an item that has not been reported. | A message says no matching items were found. | Successfully stated 'No matching items were found.' | Done |
+| 6 | View All Items | Select option 4 after reporting multiple items. | All reported items are displayed. | Successfully showed all reported items. | Done |
+| 7 | Update Item Status | Select option 5 and change an item's status to Returned. | The item's status changes to Returned. | Successfully changed to 'Returned' | Done |
+| 8 | Invalid Item ID | Enter an ID that does not exist. | A message says no item was found with that ID. | Successfully stated 'No item was found with that ID.' | Done |
+| 9 | Invalid Menu Choice | Enter an invalid menu choice, such as 9. | An error message appears and the menu displays again. | Successfully stated 'Invalid choice. Please enter a number from 1 to 6.' | Done |
 | 10 | Empty Item Name | Try reporting an item without entering a name. | The program asks the user to enter an item name. | Pending testing | Pending |
 | 11 | Empty Item List | Start with no reported items and select option 4. | A message says there are currently no reported items. | Pending testing | Pending |
 | 12 | Save and Load Data | Report an item, exit, reopen the program, and view all items. | Previously reported items are still available. | Pending testing | Pending |
