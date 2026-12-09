@@ -16,9 +16,9 @@ This test log records the testing completed for the Campus Lost and Found Tracke
 | 7 | Update Item Status | Select option 5 and change an item's status to Returned. | The item's status changes to Returned. | Successfully changed to 'Returned' | Done |
 | 8 | Invalid Item ID | Enter an ID that does not exist. | A message says no item was found with that ID. | Successfully stated 'No item was found with that ID.' | Done |
 | 9 | Invalid Menu Choice | Enter an invalid menu choice, such as 9. | An error message appears and the menu displays again. | Successfully stated 'Invalid choice. Please enter a number from 1 to 6.' | Done |
-| 10 | Empty Item Name | Try reporting an item without entering a name. | The program asks the user to enter an item name. | Pending testing | Pending |
+| 10 | Empty Item Name | Try reporting an item without entering a name. | The program asks the user to enter an item name. | Successfully stated 'Item name cannot be empty.' and asked to enter a new item. | Done |
 | 11 | Empty Item List | Start with no reported items and select option 4. | A message says there are currently no reported items. | Pending testing | Pending |
-| 12 | Save and Load Data | Report an item, exit, reopen the program, and view all items. | Previously reported items are still available. | Pending testing | Pending |
+| 12 | Save and Load Data | Report an item, exit, reopen the program, and view all items. | Previously reported items are still available. | Successfully remembered the previous data after closing. | Done |
 | 13 | Update Saved Data | Change an item's status, exit, reopen the program, and view the item. | The updated status is still saved. | Pending testing | Pending |
 | 14 | Delete Saved Data | Delete an item, exit, reopen the program, and see if item has been removed. | The item has been removed from list and file. | Pending testing | Pending |
 | 15 | Date Formatting | Give a wrongly formatted or nonexistent date. | Date is reprompted until correct format and existent date is given. | Pending testing | Pending |
