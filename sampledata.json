@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Black Water Bottle",
+        "description": "Black Hydro Flask with a silver lid",
+        "category": "Water Bottles",
+        "location": "Student Union",
+        "date": "11/15/2026",
+        "status": "Lost"
+    },
+    {
+        "id": 2,
+        "name": "Car Keys",
+        "description": "Set of three keys with a blue keychain",
+        "category": "Keys",
+        "location": "Library",
+        "date": "11/20/2026",
+        "status": "Found"
+    },
+    {
+        "id": 3,
+        "name": "Wireless Headphones",
+        "description": "White wireless headphones in a black case",
+        "category": "Miscellaneous",
+        "location": "Engineering Building",
+        "date": "11/25/2026",
+        "status": "Lost"
+    },
+    {
+        "id": 4,
+        "name": "Purple Backpack",
+        "description": "Purple backpack with two front pockets",
+        "category": "Miscellaneous",
+        "location": "Hale Library",
+        "date": "12/01/2026",
+        "status": "Found"
+    },
+    {
+        "id": 5,
+        "name": "Student Hoodie",
+        "description": "Gray hoodie with a university logo",
+        "category": "Clothes",
+        "location": "Rec Center",
+        "date": "12/05/2026",
+        "status": "Returned"
+    },
+    {
+        "id": 6,
+        "name": "Blue Wallet",
+        "description": "Small blue wallet with no identifying information",
+        "category": "Wallets",
+        "location": "Dining Center",
+        "date": "12/07/2026",
+        "status": "Found"
+    }
+]
