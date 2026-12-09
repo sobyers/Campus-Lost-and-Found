@@ -175,7 +175,7 @@ def report_item(status):
         category = "Sports Equipment"
     
     elif category == 7:
-        category == "Miscellaneous"
+        category = "Miscellaneous"
 
     location = input("Location lost or found: ")
 
