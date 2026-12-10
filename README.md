@@ -14,7 +14,7 @@ The purpose of this project is to create an application that allows users to rep
 - Users can update an items status (lost, found, or returned).
 - Users can delete items from the file.
 
-The program uses ten functions: five for the menu option, a function that summarizes all categories of data, a main function, a function that displays the listed information about each item, a function that loads entries from the text file, and a function that adds items to the text file.
+The program uses fourteen functions: five for the menu options, a main function, a function that displays the main menu, a function that displays the listed information about each item, a function that loads entries from the text file, a function that saves items to the text file, a function that ensures that the date is formatted correctly and exists, a function that bubble sorts the list by newest date, a function that summarizes all categories of data, and a function that deletes outdated data.
 ## Usage Instructions
 - Select a number from the displayed menu, both valid and invalid will show a result.
 - Fill in all fields the program prompts.
@@ -29,3 +29,5 @@ The program uses ten functions: five for the menu option, a function that summar
 ## Known Limitations
 - The current text-file format uses commas to separate item information. Commas inside item descriptions or other fields may cause loading problems.
 - All required item fields must be entered before an item can be reported.
+- Date function does not account for leap years.
+- Delete outdated function only accounts for months not days. If the month is six months after it will get deleted even if the day makes it less than six months
