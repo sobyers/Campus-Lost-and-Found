@@ -16,6 +16,7 @@ The purpose of this project is to create an application that allows users to rep
 
 The program uses fourteen functions: five for the menu options, a main function, a function that displays the main menu, a function that displays the listed information about each item, a function that loads entries from the text file, a function that saves items to the text file, a function that ensures that the date is formatted correctly and exists, a function that bubble sorts the list by newest date, a function that summarizes all categories of data, and a function that deletes outdated data.
 ## Exact Run Command
+python Campus-Lost-and-Found.py
 
 ## Usage Instructions
 - Select a number from the displayed menu, both valid and invalid will show a result.
