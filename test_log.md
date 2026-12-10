@@ -23,7 +23,8 @@ This test log records the testing completed for the Campus Lost and Found Tracke
 | 14 | Delete Saved Data | Delete an item, exit, reopen the program, and see if item has been removed. | The item has been removed from list and file. | Successfully removed item and saved changes to list after reopening. | Done |
 | 15 | Date Formatting | Give a wrongly formatted or nonexistent date. | Date is prompted until correct format and existent date is given. | Successfully states what's wrong with the inputted date and prompts for a correct date. | Done |
 | 16 | Outdated Deletion | Enter a new input six months older. | Items older than six months will be deleted. | Successfully deleted items that were six months older than the newest date logged by reported items. | Done |
-| 17 | Sorts Items By Date | Enter an input older than a current input | Entered input will be organized later than previous input | Successfully organized items from oldest to newest. | Done |
+| 17 | Sorts Items By Date | Enter an input older than a current input. | Entered input will be organized later than previous input | Successfully organized items from oldest to newest. | Done |
+| 18 | Summarizes Categories | Enter an input then view all reported items. | End of 'View All Reported Items' has a summary of how many items are in each category. | Successfully outputs how many items are in each feature. | Done |
 
 ## Testing Summary
 
