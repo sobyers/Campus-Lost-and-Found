@@ -30,8 +30,6 @@ python Campus-Lost-and-Found.py
 - Select an integer 1-7 for a category.
 - Format date as mm/dd/yyyy.
 
--- Add specific commands to give certain outputs
-
 ## File Descriptions
 - Approved Proposal: Submitted proposal approved by the professor.
 - Contribution Summary: Summarizes what work each team member did in the coding, testing, documenting, and reviewing stages.
