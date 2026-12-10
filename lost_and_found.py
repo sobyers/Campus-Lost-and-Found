@@ -364,6 +364,40 @@ def delete_outdated():
     for item in outdated_items:
         items.remove(item)
 
+# Sorts all items from newest to oldest by date lost/found
+def sort_by():
+    
+    count = len(items)
+    
+    for m in range(count):
+    
+        for n in range(count - m - 1):
+            split_date1 = items[n]["date"].split("/")
+            month1 = int(split_date1[0])
+            day1 = int(split_date1[1])
+            year1 = int(split_date1[2])
+
+            split_date2 = items[n+1]["date"].split("/")
+            month2 = int(split_date2[0])
+            day2 = int(split_date2[1])
+            year2 = int(split_date2[2])
+
+            swap = False
+
+            if year1 > year2:
+                swap = True
+            
+            elif year1 == year2 and month1 > month2:
+                swap = True
+            
+            elif year1 == year2 and month1 == month2 and day1 > day2:
+                swap = True
+
+            if swap:
+                temp = items[n]
+                items[n] = items[n+1]
+                items[n+1] = temp
+
 
 # Runs the program
 def main():
@@ -376,6 +410,7 @@ def main():
 
         main_menu()
         delete_outdated()
+        sort_by()
 
         choice = input("Enter your choice: ")
 
