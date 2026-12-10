@@ -3,7 +3,7 @@ Group 7: Campus Lost and Found project for CIS 116.
 ## Team Members
 Kallie Keiter and Sophia Byers
 ## Python Version
-Python Version 3
+Python Version 3.14.2
 ## Purpose
 The purpose of this project is to create an application that allows users to report and find lost items, storing all reported items within a file giving each item a unique ID. Users can search for specific items in the list as well as view all items regardless of whether they are marked lost or found. 
 ## Features
@@ -15,6 +15,8 @@ The purpose of this project is to create an application that allows users to rep
 - Users can delete items from the file.
 
 The program uses fourteen functions: five for the menu options, a main function, a function that displays the main menu, a function that displays the listed information about each item, a function that loads entries from the text file, a function that saves items to the text file, a function that ensures that the date is formatted correctly and exists, a function that bubble sorts the list by newest date, a function that summarizes all categories of data, and a function that deletes outdated data.
+## Exact Run Command
+
 ## Usage Instructions
 - Select a number from the displayed menu, both valid and invalid will show a result.
 - Fill in all fields the program prompts.
