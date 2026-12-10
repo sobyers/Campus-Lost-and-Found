@@ -20,8 +20,6 @@ The program uses fourteen functions: five for the menu options, a main function,
 - Fill in all fields the program prompts.
 - On the main menu hit '6' to completely exit the program.
 -- Add specific commands to give certain outputs
-## Exact Run Command
----
 ## File Descriptions
 - lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
 - item.json: File used to store all reported items
