@@ -14,9 +14,10 @@ The purpose of this project is to create an application that allows users to rep
 - Users can report an item that they have found, giving the item a name, description, category, and the location and date the item was found.
 - Users can report an item that they have lost, giving the item a name, description, category, and the location and date the item was lost.
 - Specific lost items can be searched for in the file using name, location, or category. If the search matches any of these categories the user will receive a matching item or will be informed there are no items matching that description.
-- Users can see every item listed in the file with their ID, name, description, category, location, date added, and whether the item is lost, found, or returned.
+- Users can see every item listed in the file with their ID, name, description, category, location, date added, and whether the item is lost, found, or returned from items with the oldest date to items with the newest date.
 - Users can update an items status (lost, found, or returned).
 - Users can delete items from the file.
+- Items with a date six months older than the item with the newest date are automatically deleted.
 
 The program uses fourteen functions: five for the menu options, a main function, a function that displays the main menu, a function that displays the listed information about each item, a function that loads entries from the text file, a function that saves items to the text file, a function that ensures that the date is formatted correctly and exists, a function that bubble sorts the list by newest date, a function that summarizes all categories of data, and a function that deletes outdated data.
 
