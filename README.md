@@ -1,11 +1,15 @@
 # Campus-Lost-and-Found
 Group 7: Campus Lost and Found project for CIS 116.
+
 ## Team Members
 Kallie Keiter and Sophia Byers
+
 ## Python Version
 Python Version 3.14.2
+
 ## Purpose
 The purpose of this project is to create an application that allows users to report and find lost items, storing all reported items within a file giving each item a unique ID. Users can search for specific items in the list as well as view all items regardless of whether they are marked lost or found. 
+
 ## Features
 - Users can report an item that they have found, giving the item a name, description, category, and the location and date the item was found.
 - Users can report an item that they have lost, giving the item a name, description, category, and the location and date the item was lost.
@@ -15,18 +19,25 @@ The purpose of this project is to create an application that allows users to rep
 - Users can delete items from the file.
 
 The program uses fourteen functions: five for the menu options, a main function, a function that displays the main menu, a function that displays the listed information about each item, a function that loads entries from the text file, a function that saves items to the text file, a function that ensures that the date is formatted correctly and exists, a function that bubble sorts the list by newest date, a function that summarizes all categories of data, and a function that deletes outdated data.
+
 ## Exact Run Command
 python Campus-Lost-and-Found.py
 
 ## Usage Instructions
 - Select a number from the displayed menu, both valid and invalid will show a result.
 - Fill in all fields the program prompts.
-- On the main menu hit '6' to completely exit the program.
+- Select an integer 1-7 for a category.
+- Format date as mm/dd/yyyy.
+
 -- Add specific commands to give certain outputs
+
 ## File Descriptions
 - lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
-- item.json: File used to store all reported items
-- test_log: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
+- item.json: File used to store all reported items.
+- test_log.md: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
+- Approved Proposal: Submitted proposal approved by the professor.
+- Contribution Summary: Summarizes what work each team member did in the coding, testing, documenting, and reviewing stages.
+
 ## Known Limitations
 - The current text-file format uses commas to separate item information. Commas inside item descriptions or other fields may cause loading problems.
 - All required item fields must be entered before an item can be reported.
