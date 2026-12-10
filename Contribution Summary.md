@@ -1,6 +1,6 @@
 ## Contribution Summary
 ### Sophia:
-Code:
+Code: Worked on the date system that 
 
 Testing:
 
