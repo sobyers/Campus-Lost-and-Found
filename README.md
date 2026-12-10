@@ -33,11 +33,11 @@ python Campus-Lost-and-Found.py
 -- Add specific commands to give certain outputs
 
 ## File Descriptions
-- lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
-- item.json: File used to store all reported items.
-- test_log.md: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
 - Approved Proposal: Submitted proposal approved by the professor.
 - Contribution Summary: Summarizes what work each team member did in the coding, testing, documenting, and reviewing stages.
+- item.json: File used to store all reported items.
+- lost_and_found.py: Holds all of the python code for the program. All information is stored in a json file.
+- test_log.md: Record of our program execution using persistence tests, edge cases, valid and invalid inputs, and all fixes made during trial runs.
 
 ## Known Limitations
 - The current text-file format uses commas to separate item information. Commas inside item descriptions or other fields may cause loading problems.
