@@ -1,5 +1,6 @@
 ## Contribution Summary
 ### Sophia:
+Code:
 ---
 ### Kallie:
 Code: Worked on the functionality for reporting lost and found items and searching for reported items. Helped develop input validation and item information collection. Wrote the display function and layout of the main code.
