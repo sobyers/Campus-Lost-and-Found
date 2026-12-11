@@ -8,7 +8,7 @@ Kallie Keiter and Sophia Byers
 Python Version 3.14.2
 
 ## Purpose
-The purpose of this project is to create an application that allows users to report and find lost items, storing all reported items within a file giving each item a unique ID. Users can search for specific items in the list as well as view all items regardless of whether they are marked lost or found. 
+Online we've seen a lot of posts about people around campus losing objects and struggling to try and find them. The purpose of this project is to create an application that allows users to report and find lost items, storing all reported items within a file giving each item a unique ID. Users can search for specific items in the list as well as view all items regardless of whether they are marked lost or found. Having an easy-to-use logging system of items found around campus will help to solve the lost and found issue.
 
 ## Features
 - Users can report an item that they have found, giving the item a name, description, category, and the location and date the item was found.
