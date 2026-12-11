@@ -2,7 +2,7 @@
 ### Sophia:
 Code: Wrote on the date system that checks formatting and confirms the date exists. Worked on the sorting feature, passive deletion feature, manual deletion, and the summarizing categories feature. Helped with the category system.
 
-Testing: Tested the sorting feature, tested the features for deleting reports both manually and by date, category summarization, and date formatting function. 
+Testing: Tested the sorting feature, tested the features for deleting reports both manually and by date, category summarization, and date formatting function. Helped test if data was saved when closing and reopening the file and helped identify and fix errors.
 
 Documentation: Contributed to the test log and README.md, including project features, usage instructions, run command, and limitations.
 
